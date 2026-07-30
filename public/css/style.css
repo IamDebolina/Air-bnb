@@ -1,0 +1,36 @@
+body{
+   
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.nav-link{
+    color:rgb(245, 223, 223);
+}
+
+.fa-compass{
+    color:rgb(252, 77, 77) !important
+}
+.footer{
+    background-color: rgb(225, 224, 224);
+}
+.card-listing{
+    border:none !important;
+    margin-bottom: 1rem;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    height: 20rem;
+    width: 20rem;
+
+}
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity:0.2;
+    background-color: white;
+}
+

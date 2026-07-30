@@ -1,0 +1,36 @@
+<%layout('/Layout/boilerplate')-%>
+    <div class="row">
+        <div class="col-8 offset-2">
+
+        
+     <form  method="POST" action="/listings/<%=listing._id%>?_method=PUT">
+        <h3>Edit Listing</h3>
+        <div>
+         <label for="title" class="form-label">Title</label>
+        <input name="listing[title]" value="<%=listing.title%>" type="text" class="form-control">
+        </div>
+        <div>
+        <label for="description" class="form-label">Description</label>
+        <textarea name="listing[description]" class="form-control"><%=listing.description%></textarea>
+        </div>
+        <div>
+        <label for="image-url" class="form-label">Image-url</label>
+        <input name="listing[image]" value="<%=listing.image%>" type="text" class="form-control">
+        </div>
+        <div>
+        <label for="price" class="form-label">Price</label>
+        <input name="listing[price]" value="<%=listing.price%>" type="number" class="form-control">
+        </div>
+        <div>
+        <label for="location" class="form-label">Location</label>
+        <input name="listing[location]" value="<%=listing.location%>" type="text" class="form-control">
+        </div>
+        <div>
+          <label for="country" class="form-label">Country</label>
+        <input name="listing[country]" value="<%=listing.country%>" type="text" class="form-control">
+        </div>
+        <button class="btn-dark">Edit</button>
+        <form/>
+         </div>
+    </div>
+   
